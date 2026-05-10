@@ -1,4 +1,5 @@
 // Données fictives pour tester l'interface sans backend
+// Gestion centralisée des erreurs HTTP (400, 404, 409, 422)
 const events = [
   {
     id: "1",
